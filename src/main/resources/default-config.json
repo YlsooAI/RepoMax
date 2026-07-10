@@ -1,0 +1,47 @@
+{
+    "enabledByDefault": false,
+    "debugOverlay": true,
+    "privateUseOnly": true,
+    "allowedServers": [
+        "localhost",
+        "127.0.0.1",
+        "::1"
+    ],
+    "perception": {
+        "scanRange": 24.0,
+        "cacheTicks": 2
+    },
+    "targeting": {
+        "maxRange": 24.0,
+        "switchAdvantage": 2.0,
+        "lockTicks": 20,
+        "ignoreInvisible": true,
+        "ignoreTeammates": true
+    },
+    "aim": {
+        "maxYawDegreesPerTick": 8.0,
+        "maxPitchDegreesPerTick": 6.0,
+        "predictionTicks": 2.5,
+        "verticalPrediction": true
+    },
+    "movement": {
+        "fightDistance": 2.75,
+        "backAwayDistance": 1.75,
+        "chaseDistance": 3.1,
+        "strafe": true,
+        "sprint": true,
+        "strafeSwitchTicks": 18
+    },
+    "combat": {
+        "attackRange": 3.0,
+        "minimumCooldown": 0.92,
+        "requireLineOfSight": true,
+        "autoSelectSword": true
+    },
+    "strategy": {
+        "retreatHealth": 6.0,
+        "reengageHealth": 12.0,
+        "searchTicks": 40,
+        "lostTargetTicks": 12
+    }
+}
